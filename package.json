@@ -11,7 +11,7 @@
     "demo": "EXPO_PUBLIC_DEMO_MODE=true expo start --web",
     "build:demo": "EXPO_PUBLIC_DEMO_MODE=true expo export --platform web --output-dir dist",
     "lint": "eslint .",
-    "test": "jest"
+    "test": "vitest run"
   },
   "dependencies": {
     "@expo/vector-icons": "*",
@@ -43,12 +43,6 @@
   "private": true,
   "author": "Brayan Wosch",
   "description": "Fleet maintenance app: service orders, quotes, approvals and vehicle checklists.",
-  "jest": {
-    "preset": "jest-expo",
-    "testMatch": [
-      "<rootDir>/tests/**/*.test.js"
-    ]
-  },
   "overrides": {
     "@expo/fingerprint": {
       "minimatch": "^11.0.8"
