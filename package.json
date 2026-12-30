@@ -1,53 +1,54 @@
 {
-  "name": "fleetmanagementapp",
+  "name": "fleet-management-app",
   "license": "0BSD",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "main": "index.js",
   "scripts": {
     "start": "expo start",
     "android": "expo start --android",
     "ios": "expo start --ios",
-    "web": "expo start --web"
+    "web": "expo start --web",
+    "demo": "EXPO_PUBLIC_DEMO_MODE=true expo start --web",
+    "build:demo": "EXPO_PUBLIC_DEMO_MODE=true expo export --platform web --output-dir dist",
+    "lint": "eslint .",
+    "test": "vitest run"
   },
   "dependencies": {
-    "@react-native-async-storage/async-storage": "^2.1.0",
-    "@react-native-community/datetimepicker": "^8.2.0",
-    "@react-native-picker/picker": "^2.10.2",
+    "@expo/vector-icons": "*",
+    "@react-native-community/datetimepicker": "9.2.1",
+    "@react-native-picker/picker": "2.11.4",
     "@react-navigation/native": "^7.0.14",
     "@react-navigation/stack": "^7.1.1",
-    "axios": "^1.7.9",
-    "bcrypt": "^5.1.1",
-    "color": "^4.2.3",
-    "cors": "^2.8.5",
-    "expo": "^52.0.35",
-    "expo-image-picker": "~16.0.3",
-    "expo-status-bar": "~2.0.0",
-    "expo-updates": "~0.26.13",
-    "express": "^4.21.2",
-    "jsonwebtoken": "^9.0.2",
-    "mysql": "^2.18.1",
-    "mysql2": "^3.11.5",
-    "react": "18.3.1",
-    "react-native": "0.76.5",
-    "react-native-datepicker": "^1.7.2",
-    "react-native-elements": "^3.4.3",
-    "react-native-gesture-handler": "^2.21.2",
-    "react-native-get-random-values": "^1.11.0",
-    "react-native-image-picker": "^7.2.3",
-    "react-native-maps": "^1.20.1",
-    "react-native-paper": "^5.12.5",
-    "react-native-reanimated": "^3.16.6",
+    "expo": "^58.0.0",
+    "expo-constants": "*",
+    "expo-font": "~58.0.12",
+    "expo-image-picker": "~58.0.10",
+    "expo-splash-screen": "~58.0.16",
+    "expo-status-bar": "~58.0.6",
+    "expo-updates": "~58.0.25",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-native": "0.88.2",
+    "react-native-gesture-handler": "~3.3.0",
     "react-native-safe-area-context": "^5.0.0",
     "react-native-screens": "^4.4.0",
-    "react-native-simple-radio-button": "^2.7.4",
-    "react-native-stack": "^1.0.0-alpha11",
-    "react-native-vector-icons": "^10.2.0"
+    "react-native-web": "^0.21.4"
   },
   "devDependencies": {
-    "@babel/core": "^7.20.0"
+    "@babel/core": "^7.20.0",
+    "eslint": "^9.39.5",
+    "eslint-config-expo": "^58.0.4",
+    "vitest": "^5.1.2"
   },
   "private": true,
-  "keywords": [],
-  "author": "",
-  "description": ""
+  "author": "Brayan Wosch",
+  "description": "Fleet maintenance app: service orders, quotes, approvals and vehicle checklists.",
+  "overrides": {
+    "@expo/fingerprint": {
+      "minimatch": "^11.0.8"
+    }
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
 }
